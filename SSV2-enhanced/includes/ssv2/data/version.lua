@@ -2,4 +2,4 @@
 CI only. Do not edit.
 --]]
 
-return "2.0.4"
+return "1.0.0"
